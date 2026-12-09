@@ -1,4 +1,4 @@
-﻿<h1 align="center">Hi, I'm Mohamed Emad 👋</h1>
+<h1 align="center">Hi, I'm Mohamed Emad 👋</h1>
 
 <p align="center">
   Backend Engineer (Laravel) · AI / Machine Learning / LLM<br/>
