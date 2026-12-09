@@ -1,7 +1,7 @@
-<h1 align="center">Hi, I'm Mohamed Emad 👋</h1>
+﻿<h1 align="center">Hi, I'm Mohamed Emad ðŸ‘‹</h1>
 
 <p align="center">
-  Backend Engineer (Laravel) · AI / Machine Learning / LLM<br/>
+  Backend Engineer (Laravel) Â· AI / Machine Learning / LLM<br/>
   I build robust APIs and add intelligence to them.
 </p>
 
@@ -13,7 +13,7 @@
 
 ---
 
-## 🛠 Tech Stack
+## ðŸ›  Tech Stack
 
 **Backend**
 
@@ -31,22 +31,22 @@
 
 ---
 
-## 🚀 Featured Projects
+## ðŸš€ Featured Projects
 
 | Project | What it is |
 |---|---|
 | [**minicrm**](https://github.com/modricelwakell/minicrm) | Laravel 11 CRM to manage clients, projects and tasks, with authentication (Breeze) and role-based permissions (Spatie) |
-| [**Home Credit Default Risk**](https://github.com/modricelwakell/Home_Credit_Default_Risk-main) | End-to-end ML pipeline for loan default prediction (XGBoost, Random Forest), best ROC-AUC ~0.98, with a Streamlit app |
+| [**Home Credit Default Risk**](https://github.com/modricelwakell/Home_Credit_Default_Risk-main) | End-to-end ML pipeline for loan default prediction (XGBoost, Random Forest, Logistic Regression) with a Streamlit app |
 | [**Hand Sign Language Detection (YOLOv8)**](https://github.com/modricelwakell/hand-sign-language-alphabet-detection-yolo) | Real-time ASL alphabet recognition with YOLOv8 and OpenCV |
 | [**Python Projects**](https://github.com/modricelwakell/python_projects) | Python games: Ping Pong (Turtle), Snake (Curses), Tic-Tac-Toe and a To-Do list app |
 
-## 📚 Currently Learning
+## ðŸ“š Currently Learning
 
 LLM engineering: working with LLM APIs, scraping and Gradio apps ([notebooks](https://github.com/modricelwakell/llm_engineering_2026)).
 
 ---
 
-## 📊 GitHub Stats
+## ðŸ“Š GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=modricelwakell&show_icons=true&theme=tokyonight&hide_border=true"/>
