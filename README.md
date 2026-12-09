@@ -1,7 +1,7 @@
-﻿<h1 align="center">Hi, I'm Mohamed Emad ðŸ‘‹</h1>
+﻿<h1 align="center">Hi, I'm Mohamed Emad 👋</h1>
 
 <p align="center">
-  Backend Engineer (Laravel) Â· AI / Machine Learning / LLM<br/>
+  Backend Engineer (Laravel) · AI / Machine Learning / LLM<br/>
   I build robust APIs and add intelligence to them.
 </p>
 
@@ -13,7 +13,7 @@
 
 ---
 
-## ðŸ›  Tech Stack
+## 🛠 Tech Stack
 
 **Backend**
 
@@ -31,7 +31,7 @@
 
 ---
 
-## ðŸš€ Featured Projects
+## 🚀 Featured Projects
 
 | Project | What it is |
 |---|---|
@@ -40,13 +40,13 @@
 | [**Hand Sign Language Detection (YOLOv8)**](https://github.com/modricelwakell/hand-sign-language-alphabet-detection-yolo) | Real-time ASL alphabet recognition with YOLOv8 and OpenCV |
 | [**Python Projects**](https://github.com/modricelwakell/python_projects) | Python games: Ping Pong (Turtle), Snake (Curses), Tic-Tac-Toe and a To-Do list app |
 
-## ðŸ“š Currently Learning
+## 📚 Currently Learning
 
 LLM engineering: working with LLM APIs, scraping and Gradio apps ([notebooks](https://github.com/modricelwakell/llm_engineering_2026)).
 
 ---
 
-## ðŸ“Š GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=modricelwakell&show_icons=true&theme=tokyonight&hide_border=true"/>
